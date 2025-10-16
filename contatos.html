@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./contatos.css"/>
+</head>
+<body>
+    <header>
+        <img id="logo" src="./logo.jpg"/>
+        <div class="title">
+            Batman: o morcego e a gata
+        </div>
+        <nav>
+            <ul>
+                <a href="./index.html">
+                    <li>Inicio</li>
+                </a>
+                <a href="./contatos.html">
+                    <li>contatos</li>
+                </a>
+                <a href="./fotos.html">
+                    <li>fotos</li>
+                </a>
+                <a href="./comentarios.html">
+                    <li>comentários</li>
+                </a>
+            </ul>
+        </nav>
+    </header>
+    <form class="form" action="./contatos.html">
+        <div class="contatos">
+            <label for="nome">Nome para contato</label>
+            <input style="display:block" id="nome" name="nome" placeholder="Nome completo"/>
+
+            <label for="CPF">CPF</label>
+            <input style="display: block;" id="CPF" name="CPF" placeholder="000.000.000-00"/>
+        
+            <label for="email">Email</label>
+            <input style="display: block;" id="email" name="email" placeholder="digite um email valido"/>
+
+            <label for="telefone">telefone</label>
+            <input style="display: block;" id="telefone" name="telefone" placeholder="Número com DDD"/>
+           
+            <label for="description">Duvida</label>
+            <textarea class="description" style="display: block;" id="description" name="description"></textarea>
+        </div>
+       
+        <button class="button1">Enviar</button>
+      
+    </form>
+</body>
+</html>
